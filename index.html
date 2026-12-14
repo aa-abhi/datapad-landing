@@ -15,8 +15,8 @@
   <meta name="theme-color" content="#050508"/>
   <meta name="color-scheme" content="dark"/>
   <title>Datapad – Toolkit for Developers, Analysts &amp; PMs</title>
-  <meta name="description" content="A growing suite of free, browser-based tools for developers, analysts, and product managers. Statistical calculators, JSON utilities, RICE prioritization, and CSV-to-dashboard - all running locally with zero tracking, zero sign-up, zero limits."/>
-  <meta name="keywords" content="developer tools, analyst tools, PM tools, free statistical calculator, A/B test calculator, statistical significance, JSON formatter, pre/post analysis, RICE calculator, feature prioritization, CSV dashboard, data visualization, browser-based tools, no-signup tools, privacy-first tools, client-side calculator, p-value calculator, conversion rate optimization, data analyst toolkit, developer utilities, product management"/>
+  <meta name="description" content="A growing suite of free, browser-based tools for developers, analysts, and product managers. Statistical calculators, JSON utilities, RICE prioritization, CSV-to-dashboard, and fake-document screening - all running locally with zero tracking, zero sign-up, zero limits."/>
+  <meta name="keywords" content="developer tools, analyst tools, PM tools, free statistical calculator, A/B test calculator, statistical significance, JSON formatter, pre/post analysis, RICE calculator, feature prioritization, CSV dashboard, data visualization, browser-based tools, no-signup tools, privacy-first tools, client-side calculator, p-value calculator, conversion rate optimization, data analyst toolkit, developer utilities, product management, fake document checker, document forgery detection, pdf tamper check"/>
   <meta name="author" content="Datapad"/>
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
   <meta name="googlebot" content="index, follow"/>
@@ -51,14 +51,15 @@
       {"@type":"ItemList","name":"Datapad Tools","description":"Free browser-based tools by Datapad","itemListElement":[
         {"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"A/B Test Calculator","url":"https://datapad.in/ab-test-calculator","applicationCategory":"BusinessApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Statistical significance calculator with p-value, confidence intervals, power analysis, Monte Carlo simulation, Bonferroni correction, and Excel export."}},
         {"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"Pre/Post Impact Analyzer","url":"https://datapad.in/pre-post-analyzer","applicationCategory":"BusinessApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Before/after statistical comparison with Z-test, Wilson confidence intervals, Cohen's h effect size, and revenue impact analysis."}},
-        {"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","name":"JSON Studio","url":"https://datapad.in/json-studio","applicationCategory":"DeveloperApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Browser-based JSON toolkit - format, minify, validate, auto-fix, diff, clean API responses, analyze logs, and convert requests."}},
+        {"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","name":"JSON Studio","url":"https://datapad.in/json-studio","applicationCategory":"DeveloperApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Browser-based JSON toolkit - format, minify, validate, auto-fix, view as a nested table, compare texts, and analyze logs."}},
         {"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"RICE Calculator","url":"https://datapad.in/rice-calculator","applicationCategory":"BusinessApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"RICE and ICE feature prioritization calculator. Score features by Reach, Impact, Confidence, and Effort. Multi-board support, sensitivity analysis, bulk paste, and shareable URLs."}},
-        {"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","name":"Glimpse","url":"https://datapad.in/glimpse","applicationCategory":"BusinessApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Drop a CSV or Google Sheet and get an auto-detected dashboard. KPI tiles, pivot tables, calculated fields, anomaly highlighting, forecasting, and shareable links - 100% browser-side."}}
+        {"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","name":"Glimpse","url":"https://datapad.in/glimpse","applicationCategory":"BusinessApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Drop a CSV or Google Sheet and get an auto-detected dashboard. KPI tiles, pivot tables, calculated fields, anomaly highlighting, forecasting, and shareable links - 100% browser-side."}},
+        {"@type":"ListItem","position":6,"item":{"@type":"SoftwareApplication","name":"Doc Check","url":"https://datapad.in/doc-check","applicationCategory":"BusinessApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Screen PDFs and images for fake-document cues in the browser: metadata, duplicates, PDF edit traces, image tampering, date and amount logic, ID checksums."}}
       ]},
       {"@type":"FAQPage","mainEntity":[
         {"@type":"Question","name":"Is Datapad free to use?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every Datapad tool is completely free - no sign-up, no paywall, no premium tier, no usage limits."}},
         {"@type":"Question","name":"Does Datapad store or transmit my data?","acceptedAnswer":{"@type":"Answer","text":"No. All computation runs entirely in your browser. Your data never leaves your device - zero analytics or telemetry calls on any tool input."}},
-        {"@type":"Question","name":"What tools does Datapad currently offer?","acceptedAnswer":{"@type":"Answer","text":"Five tools are live today: A/B Test Calculator, Pre/Post Impact Analyzer, JSON Studio, RICE Calculator, and Glimpse (CSV-to-dashboard). The toolkit is actively growing - new developer, analyst, and PM utilities ship regularly."}},
+        {"@type":"Question","name":"What tools does Datapad currently offer?","acceptedAnswer":{"@type":"Answer","text":"Six tools are live today: A/B Test Calculator, Pre/Post Impact Analyzer, JSON Studio, RICE Calculator, Glimpse (CSV-to-dashboard), and Doc Check (fake-document screening). The toolkit is actively growing - new developer, analyst, and PM utilities ship regularly."}},
         {"@type":"Question","name":"How is statistical significance calculated?","acceptedAnswer":{"@type":"Answer","text":"Two-proportion Z-test with pooled standard error. Confidence intervals use the Wilson score method. Bonferroni correction is applied automatically for multi-variant tests."}},
         {"@type":"Question","name":"What is the difference between A/B testing and pre/post analysis?","acceptedAnswer":{"@type":"Answer","text":"A/B tests use concurrent randomized groups and can prove causation. Pre/post analysis compares sequential time periods and provides directional evidence only - external factors like seasonality may explain observed changes."}},
         {"@type":"Question","name":"Why browser-based instead of cloud?","acceptedAnswer":{"@type":"Answer","text":"Privacy (your data never leaves your device), speed (no network round-trips), and reliability (works offline once loaded). It also means we don't need subscription fees - so the tools stay free."}},
@@ -808,9 +809,12 @@
 
     /* 5-COLUMN COMPACT GRID (steps down on smaller widths) */
     .products-grid{
-      display:grid;grid-template-columns:repeat(5,1fr);gap:14px;
+      display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
     }
+    @property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+    @keyframes card-orbit{to{--ang:360deg}}
     .product-card{
+      --ac-rgb:var(--pri-rgb);
       position:relative;
       border-radius:14px;
       border:1px solid var(--brd);
@@ -818,25 +822,44 @@
       padding:22px 20px;
       overflow:hidden;
       display:flex;flex-direction:column;
+      cursor:pointer;
       opacity:0;transform:translateY(24px);
-      transition:opacity .6s var(--ease),transform .6s var(--ease),
-                 box-shadow .4s var(--ease),border-color .3s;
+      transition:opacity .6s var(--ease),transform .5s var(--ease),
+                 box-shadow .4s var(--ease),border-color .3s,background .3s;
     }
+    .product-card:has(.card-icon-wrap.acc){--ac-rgb:var(--acc-rgb)}
+    .product-card:has(.card-icon-wrap.purple){--ac-rgb:var(--purple-rgb)}
+    .product-card:has(.card-icon-wrap.orange){--ac-rgb:var(--orange-rgb)}
+    .product-card:has(.card-icon-wrap.teal){--ac-rgb:var(--teal-rgb)}
     .product-card.revealed{opacity:1;transform:translateY(0)}
-    .product-card.revealed:hover{
-      transform:translateY(-3px);
-      box-shadow:0 18px 48px rgba(0,0,0,0.45),0 0 0 1px rgba(var(--pri-rgb),0.08);
-      border-color:rgba(var(--pri-rgb),0.12);
+    .product-card.revealed:hover,
+    .product-card.revealed:has(.card-action:focus-visible){
+      transform:translateY(-6px);
+      background:linear-gradient(180deg,rgba(var(--ac-rgb),0.045),var(--bg1) 55%);
+      box-shadow:0 24px 56px rgba(0,0,0,0.5),0 0 40px rgba(var(--ac-rgb),0.10),0 0 0 1px rgba(var(--ac-rgb),0.18);
+      border-color:rgba(var(--ac-rgb),0.25);
     }
+    .product-card.revealed:active{transform:translateY(-2px) scale(.995);transition-duration:.15s}
+    /* orbiting accent line around the border */
+    .product-card::before{
+      content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;
+      background:conic-gradient(from var(--ang),transparent 0 62%,rgba(var(--ac-rgb),0.95) 82%,transparent 100%);
+      -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+      -webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
+      opacity:0;transition:opacity .4s;
+    }
+    .product-card:hover::before,.product-card:has(.card-action:focus-visible)::before{opacity:1;animation:card-orbit 3.2s linear infinite}
+    .product-card:has(.card-action:focus-visible){outline:2px solid var(--acc);outline-offset:3px}
+    /* cursor spotlight (--mx/--my set from JS) */
     .card-shimmer{
-      position:absolute;inset:0;
-      background:linear-gradient(135deg,transparent 40%,rgba(var(--pri-rgb),0.03) 100%);
-      opacity:0;transition:opacity .3s;pointer-events:none;
+      position:absolute;inset:0;pointer-events:none;
+      background:radial-gradient(320px circle at var(--mx,50%) var(--my,0%),rgba(var(--ac-rgb),0.13),transparent 65%);
+      opacity:0;transition:opacity .35s;
     }
     .product-card:hover .card-shimmer{opacity:1}
     .card-corner{
       position:absolute;top:0;right:0;width:120px;height:120px;
-      background:radial-gradient(circle at top right,rgba(var(--pri-rgb),0.06),transparent 70%);
+      background:radial-gradient(circle at top right,rgba(var(--ac-rgb),0.07),transparent 70%);
       pointer-events:none;
     }
     .card-top-row{
@@ -849,7 +872,9 @@
       border:1px solid rgba(var(--pri-rgb),0.15);
       display:flex;align-items:center;justify-content:center;
       color:var(--pri);
+      transition:transform .45s var(--ease),box-shadow .45s var(--ease);
     }
+    .product-card:hover .card-icon-wrap{transform:translateY(-2px) rotate(-8deg) scale(1.1);box-shadow:0 8px 22px rgba(var(--ac-rgb),0.28)}
     .card-icon-wrap.acc{
       background:rgba(var(--acc-rgb),0.08);
       border-color:rgba(var(--acc-rgb),0.15);
@@ -890,6 +915,7 @@
       margin-bottom:5px;
     }
     .card-name{
+      transition:letter-spacing .4s var(--ease);
       font-family:var(--font);font-size:17px;font-weight:700;
       letter-spacing:-.4px;margin-bottom:8px;color:var(--t0);
       line-height:1.25;
@@ -904,25 +930,41 @@
       border-bottom:1px solid rgba(255,255,255,0.03);
       display:flex;align-items:center;gap:7px;
       line-height:1.4;
+      transition:transform .4s var(--ease),color .3s;
     }
     .card-features li:last-child{border-bottom:none}
+    .product-card:hover .card-features li{transform:translateX(5px);color:var(--t0)}
+    .product-card:hover .card-features li:nth-child(2){transition-delay:.04s}
+    .product-card:hover .card-features li:nth-child(3){transition-delay:.08s}
+    .product-card:hover .card-features li:nth-child(4){transition-delay:.12s}
+    .product-card:hover .feat-dot{opacity:1;box-shadow:0 0 8px rgba(var(--ac-rgb),0.9)}
     .feat-dot{
       width:3.5px;height:3.5px;border-radius:50%;
-      background:var(--pri);flex-shrink:0;opacity:.7;
+      background:rgb(var(--ac-rgb));flex-shrink:0;opacity:.7;transition:opacity .3s,box-shadow .3s;
     }
     .card-action{
       display:flex;align-items:center;justify-content:space-between;
-      padding:10px 14px;
-      background:rgba(var(--pri-rgb),0.06);
-      border:1px solid rgba(var(--pri-rgb),0.15);
-      border-radius:9px;color:var(--pri);
-      text-decoration:none;font-size:12px;font-weight:600;
-      font-family:var(--font);transition:all .25s var(--ease);
+      padding:14px 0 0;
+      border-top:1px solid rgba(255,255,255,0.06);
+      color:rgb(var(--ac-rgb));
+      text-decoration:none;font-size:12.5px;font-weight:600;letter-spacing:.2px;
+      font-family:var(--font);
     }
-    .card-action:hover{
-      background:rgba(var(--pri-rgb),0.12);
-      border-color:rgba(var(--pri-rgb),0.3);
-      box-shadow:0 0 16px rgba(var(--pri-rgb),0.1);
+    /* stretched link: the whole tile is the click target */
+    .card-action::after{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit}
+    .card-action svg{
+      box-sizing:content-box;width:13px;height:13px;padding:6px;border-radius:50%;
+      border:1px solid rgba(var(--ac-rgb),0.3);
+      transition:transform .4s var(--ease),background .3s,color .3s,box-shadow .3s;
+    }
+    .product-card:hover .card-action svg{
+      background:rgb(var(--ac-rgb));color:#04120a;border-color:rgb(var(--ac-rgb));
+      transform:translate(2px,-2px) rotate(45deg);
+      box-shadow:0 6px 18px rgba(var(--ac-rgb),0.4);
+    }
+    @media (prefers-reduced-motion:reduce){
+      .product-card,.product-card *{transition-duration:.01ms!important;transition-delay:0s!important}
+      .product-card::before{animation:none!important}
     }
 
     /* ROADMAP */
@@ -1203,7 +1245,7 @@
        ════════════════════════════════════════════ */
 
     @media(max-width:1280px){
-      .products-grid{grid-template-columns:repeat(4,1fr);gap:14px}
+      .products-grid{grid-template-columns:repeat(3,1fr);gap:14px}
     }
     @media(max-width:1180px){
       .products-grid{gap:12px}
@@ -1263,7 +1305,7 @@
       .card-desc{font-size:11.5px;margin-bottom:12px}
       .card-features{margin-bottom:14px}
       .card-features li{font-size:10.5px;padding:4px 0}
-      .card-action{padding:9px 12px;font-size:11.5px}
+      .card-action{padding:12px 0 0;font-size:11.5px}
 
       .faq-grid{grid-template-columns:1fr;gap:8px}
       .about-grid{grid-template-columns:1fr;gap:16px}
@@ -1428,7 +1470,7 @@
       .card-meta{font-size:9.5px}
       .card-desc{font-size:12.5px;margin-bottom:14px;line-height:1.65}
       .card-features li{font-size:11.5px;padding:5px 0}
-      .card-action{padding:11px 14px;font-size:12.5px;min-height:44px}
+      .card-action{padding:14px 0 0;font-size:12.5px;min-height:44px}
 
       .roadmap-card{padding:26px 20px;border-radius:16px}
       .roadmap-title{font-size:19px;line-height:1.3}
@@ -1562,7 +1604,7 @@
   <div style="padding:24px;max-width:680px;margin:40px auto;background:#0a0a0f;border:1px solid rgba(255,255,255,0.08);border-radius:12px;color:#c8c8d4;font-family:system-ui,sans-serif">
     <h1 style="color:#fff;font-size:22px;margin-bottom:14px">Datapad – The Browser-Based Toolkit</h1>
     <p style="margin-bottom:10px">Datapad is a growing suite of free, browser-based tools for developers, analysts, and product managers. All tools run entirely in your browser using JavaScript - please enable JavaScript and reload to use them.</p>
-    <p style="margin-bottom:14px">Tools currently live: <a href="/ab-test-calculator" style="color:#00ff88">A/B Test Calculator</a> · <a href="/pre-post-analyzer" style="color:#00ff88">Pre/Post Impact Analyzer</a> · <a href="/json-studio" style="color:#00ff88">JSON Studio</a> · <a href="/rice-calculator" style="color:#00ff88">RICE Calculator</a> · <a href="/glimpse" style="color:#00ff88">Glimpse</a></p>
+    <p style="margin-bottom:14px">Tools currently live: <a href="/ab-test-calculator" style="color:#00ff88">A/B Test Calculator</a> · <a href="/pre-post-analyzer" style="color:#00ff88">Pre/Post Impact Analyzer</a> · <a href="/json-studio" style="color:#00ff88">JSON Studio</a> · <a href="/rice-calculator" style="color:#00ff88">RICE Calculator</a> · <a href="/glimpse" style="color:#00ff88">Glimpse</a> · <a href="/doc-check" style="color:#00ff88">Doc Check</a></p>
     <p>Contact: <a href="mailto:hello.datapad@gmail.com" style="color:#00ff88">hello.datapad@gmail.com</a></p>
   </div>
 </noscript>
@@ -1579,6 +1621,7 @@
     </a>
     <nav aria-label="Main">
       <a href="#products" class="nav-link">Tools</a>
+      <a href="/json-studio" class="nav-link">JSON Studio</a>
       <a href="#roadmap" class="nav-link">Roadmap</a>
       <a href="#faq" class="nav-link">FAQ</a>
       <a href="#contact" class="nav-link">Contact</a>
@@ -1928,10 +1971,10 @@
       <div class="section-head-left">
         <div class="section-tag">01 / Live tools</div>
         <h2 class="section-title" id="products-heading">Built for the work between<br/>data and decisions</h2>
-        <p class="section-desc">Five tools live today, with new utilities shipping continuously. Each one solves a specific problem developers, analysts, and PMs hit weekly - and skips the bloat you'd get from a SaaS dashboard.</p>
+        <p class="section-desc">Six tools live today, with new utilities shipping continuously. Each one solves a specific problem developers, analysts, and PMs hit weekly - and skips the bloat you'd get from a SaaS dashboard.</p>
       </div>
       <div class="section-head-meta">
-        <span><span class="shm-num">5</span> live</span>
+        <span><span class="shm-num">6</span> live</span>
         <span class="shm-sep"></span>
         <span><span class="shm-num">3+</span> shipping soon</span>
       </div>
@@ -1987,6 +2030,30 @@
         </a>
       </article>
 
+      <article class="product-card" role="listitem" aria-labelledby="glimpse-name">
+        <div class="card-shimmer" aria-hidden="true"></div>
+        <div class="card-corner" aria-hidden="true"></div>
+        <div class="card-top-row">
+          <div class="card-icon-wrap teal" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <span class="card-badge"><span class="badge-live-dot" aria-hidden="true"></span>Live</span>
+        </div>
+        <div class="card-meta">For data explorers</div>
+        <h3 class="card-name" id="glimpse-name">Glimpse</h3>
+        <p class="card-desc">Drop a CSV, get a dashboard. Auto-detected charts, calculated fields, and shareable links - all in your browser.</p>
+        <ul class="card-features" aria-label="Features">
+          <li><span class="feat-dot" aria-hidden="true"></span>Auto-suggested charts</li>
+          <li><span class="feat-dot" aria-hidden="true"></span>KPI · pivot · forecast · heatmap</li>
+          <li><span class="feat-dot" aria-hidden="true"></span>Calculated fields &amp; filters</li>
+          <li><span class="feat-dot" aria-hidden="true"></span>Share via link or .glimpse.json</li>
+        </ul>
+        <a href="/glimpse" class="card-action" aria-label="Launch Glimpse">
+          Launch
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </article>
+
       <article class="product-card" role="listitem" aria-labelledby="json-name">
         <div class="card-shimmer" aria-hidden="true"></div>
         <div class="card-corner" aria-hidden="true"></div>
@@ -1998,12 +2065,12 @@
         </div>
         <div class="card-meta">For developers</div>
         <h3 class="card-name" id="json-name">JSON Studio</h3>
-        <p class="card-desc">Complete JSON workbench - format, auto-fix, diff, API cleaner, log analyzer, request converter.</p>
+        <p class="card-desc">Complete JSON workbench - format, auto-fix, nested table view, diff checker, and log analyzer.</p>
         <ul class="card-features" aria-label="Features">
           <li><span class="feat-dot" aria-hidden="true"></span>Format with highlighting</li>
           <li><span class="feat-dot" aria-hidden="true"></span>Auto-fix syntax errors</li>
-          <li><span class="feat-dot" aria-hidden="true"></span>Diff &amp; API cleaner</li>
-          <li><span class="feat-dot" aria-hidden="true"></span>cURL · Fetch · Axios</li>
+          <li><span class="feat-dot" aria-hidden="true"></span>Nested table view &amp; CSV export</li>
+          <li><span class="feat-dot" aria-hidden="true"></span>Diff checker &amp; log analyzer</li>
         </ul>
         <a href="/json-studio" class="card-action" aria-label="Launch JSON Studio">
           Launch
@@ -2035,25 +2102,25 @@
         </a>
       </article>
 
-      <article class="product-card" role="listitem" aria-labelledby="glimpse-name">
+      <article class="product-card" role="listitem" aria-labelledby="dc-name">
         <div class="card-shimmer" aria-hidden="true"></div>
         <div class="card-corner" aria-hidden="true"></div>
         <div class="card-top-row">
-          <div class="card-icon-wrap teal" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          <div class="card-icon-wrap purple" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15l2 2 4-4"/></svg>
           </div>
-          <span class="card-badge"><span class="badge-live-dot" aria-hidden="true"></span>Live</span>
+          <span class="card-badge"><span class="badge-live-dot" aria-hidden="true"></span>Live · Beta</span>
         </div>
-        <div class="card-meta">For data explorers</div>
-        <h3 class="card-name" id="glimpse-name">Glimpse</h3>
-        <p class="card-desc">Drop a CSV, get a dashboard. Auto-detected charts, calculated fields, and shareable links - all in your browser.</p>
+        <div class="card-meta">For reviewers &amp; ops</div>
+        <h3 class="card-name" id="dc-name">Doc Check</h3>
+        <p class="card-desc">Screen PDFs and images for fake-document cues - edits, reuse, broken maths, invalid IDs - without uploading anything.</p>
         <ul class="card-features" aria-label="Features">
-          <li><span class="feat-dot" aria-hidden="true"></span>Auto-suggested charts</li>
-          <li><span class="feat-dot" aria-hidden="true"></span>KPI · pivot · forecast · heatmap</li>
-          <li><span class="feat-dot" aria-hidden="true"></span>Calculated fields &amp; filters</li>
-          <li><span class="feat-dot" aria-hidden="true"></span>Share via link or .glimpse.json</li>
+          <li><span class="feat-dot" aria-hidden="true"></span>Metadata, duplicate &amp; PDF edit traces</li>
+          <li><span class="feat-dot" aria-hidden="true"></span>JPEG error-level heatmap</li>
+          <li><span class="feat-dot" aria-hidden="true"></span>Date, amount &amp; ID checksum logic</li>
+          <li><span class="feat-dot" aria-hidden="true"></span>Editable required-elements sheet</li>
         </ul>
-        <a href="/glimpse" class="card-action" aria-label="Launch Glimpse">
+        <a href="/doc-check" class="card-action" aria-label="Launch Doc Check">
           Launch
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
         </a>
@@ -2196,7 +2263,7 @@
         </div>
         <div class="faq-body">
           <div class="faq-body-inner">
-            <p class="faq-answer">Five tools are live today: A/B Test Calculator, Pre/Post Impact Analyzer, JSON Studio, RICE Calculator, and Glimpse (drop a CSV, get a dashboard). The toolkit is actively growing - new developer, analyst, and PM utilities ship regularly. Funnel Analyzer, Survey Analyzer, CSV Studio, and Sample Size Planner are next in queue.</p>
+            <p class="faq-answer">Six tools are live today: A/B Test Calculator, Pre/Post Impact Analyzer, JSON Studio, RICE Calculator, Glimpse (drop a CSV, get a dashboard), and Doc Check (screen documents for fake-document cues). The toolkit is actively growing - new developer, analyst, and PM utilities ship regularly. Funnel Analyzer, Survey Analyzer, CSV Studio, and Sample Size Planner are next in queue.</p>
             <div class="faq-chips">
               <span class="faq-chip">4-live</span>
               <span class="faq-chip">growing</span>
@@ -2324,6 +2391,7 @@
       <a href="/json-studio">JSON Studio</a>
       <a href="/rice-calculator">RICE Calculator</a>
       <a href="/glimpse">Glimpse</a>
+      <a href="/doc-check">Doc Check</a>
       <a href="#roadmap">Roadmap</a>
       <a href="mailto:hello.datapad@gmail.com">Contact</a>
     </nav>
@@ -2347,11 +2415,18 @@
 /* SCROLL REVEAL */
 (function(){
   var obs=new IntersectionObserver(function(entries){
-    entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('revealed')});
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('revealed');if(e.target.classList.contains('product-card')){(function(t){setTimeout(function(){t.style.transitionDelay='0s'},1300)})(e.target)}}});
   },{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
   document.querySelectorAll('.reveal,.product-card,.faq-card').forEach(function(el){obs.observe(el)});
   document.querySelectorAll('.product-card').forEach(function(card,i){
     card.style.transitionDelay=(i*0.08)+'s';
+  });
+  document.querySelectorAll('.product-card').forEach(function(card){
+    card.addEventListener('pointermove',function(ev){
+      var r=card.getBoundingClientRect();
+      card.style.setProperty('--mx',((ev.clientX-r.left)/r.width*100).toFixed(1)+'%');
+      card.style.setProperty('--my',((ev.clientY-r.top)/r.height*100).toFixed(1)+'%');
+    });
   });
   document.querySelectorAll('.faq-card').forEach(function(card,i){
     card.style.transitionDelay=(i*0.05)+'s';

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KXK3M3879Q"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KXK3M3879Q');
+  </script>
+
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <meta name="theme-color" content="#050508"/>
+  <meta name="color-scheme" content="dark"/>
+  <title>Page not found | Datapad</title>
+  <meta name="description" content="This Datapad page doesn't exist. Pick one of the free browser-based tools instead."/>
+  <meta name="robots" content="noindex, follow"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <style>
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    :root{--pri:#00ff88;--acc:#00d4ff;--bg0:#050508;--bg1:#0a0a0f;--bg2:#111118;--t0:#fff;--t1:#c8c8d4;--t2:#8a8aa0;--brd:rgba(255,255,255,.08);--font:'Outfit',sans-serif;--mono:'DM Mono',monospace}
+    body{background:var(--bg0);color:var(--t1);font-family:var(--font);line-height:1.55;min-height:100vh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased;
+      background-image:radial-gradient(ellipse 60% 40% at 50% 0%,rgba(0,255,136,.07),transparent 70%)}
+    a{color:inherit;text-decoration:none}
+    a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+    header{padding:18px 24px;border-bottom:1px solid var(--brd)}
+    .brand{display:inline-flex;align-items:center;gap:10px;color:var(--t0);font-weight:700;letter-spacing:-.2px}
+    .brand img{width:26px;height:26px;border-radius:6px}
+    main{flex:1;width:100%;max-width:760px;margin:0 auto;padding:64px 24px 40px}
+    .code{font:500 12px var(--mono);letter-spacing:1.6px;text-transform:uppercase;color:var(--pri)}
+    h1{color:var(--t0);font-size:clamp(34px,6vw,52px);font-weight:700;letter-spacing:-1.2px;line-height:1.08;margin:12px 0 14px}
+    .lead{color:var(--t2);font-size:16px;max-width:520px}
+    .path{display:inline-block;margin-top:14px;font:12.5px var(--mono);color:var(--t2);background:var(--bg2);border:1px solid var(--brd);border-radius:8px;padding:4px 10px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}
+    .suggest{margin-top:24px;padding:14px 16px;border:1px solid rgba(0,255,136,.3);background:rgba(0,255,136,.06);border-radius:12px;font-size:15px}
+    .suggest a{color:var(--pri);font-weight:600;border-bottom:1px solid rgba(0,255,136,.4)}
+    .actions{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap}
+    .btn{font:600 14px var(--font);padding:10px 18px;border-radius:10px;border:1px solid var(--brd);background:var(--bg2);color:var(--t0);cursor:pointer;transition:.2s}
+    .btn:hover{border-color:var(--pri);color:var(--pri)}
+    .btn.pri{background:var(--pri);color:#04120a;border-color:var(--pri)}
+    .btn.pri:hover{filter:brightness(1.1);color:#04120a}
+    h2{margin:46px 0 14px;font:500 12px var(--mono);letter-spacing:1.2px;text-transform:uppercase;color:var(--t2)}
+    ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+    li a{display:block;height:100%;padding:14px 16px;border:1px solid var(--brd);background:var(--bg1);border-radius:12px;transition:.2s}
+    li a:hover{border-color:rgba(0,255,136,.45);transform:translateY(-2px)}
+    li b{display:block;color:var(--t0);font-weight:600;font-size:15px}
+    li span{font-size:12.5px;color:var(--t2)}
+    footer{padding:22px;text-align:center;font:12px var(--mono);color:var(--t2);border-top:1px solid var(--brd)}
+    footer a:hover{color:var(--pri)}
+  </style>
+</head>
+<body>
+  <header><a class="brand" href="/" aria-label="Datapad home"><img src="/logo.png" alt="" width="26" height="26"/>Datapad</a></header>
+
+  <main id="main">
+    <p class="code">Error 404</p>
+    <h1>This page doesn't exist</h1>
+    <p class="lead">The link may be mistyped, or the page has moved. Here is where you probably wanted to go.</p>
+    <span class="path" id="path" hidden></span>
+
+    <div class="suggest" id="suggest" role="status" hidden></div>
+
+    <div class="actions">
+      <a class="btn pri" href="/">Back to Datapad</a>
+      <button class="btn" type="button" id="back">Go back</button>
+    </div>
+
+    <h2>Free tools</h2>
+    <ul id="tools">
+      <li><a href="/ab-test-calculator"><b>A/B Test Calculator</b><span>Statistical significance for experiments</span></a></li>
+      <li><a href="/pre-post-analyzer"><b>Pre/Post Analyzer</b><span>Before/after impact analysis</span></a></li>
+      <li><a href="/glimpse"><b>Glimpse</b><span>Drop a CSV, get a dashboard</span></a></li>
+      <li><a href="/json-studio"><b>JSON Studio</b><span>Format, fix, diff and explore JSON</span></a></li>
+      <li><a href="/rice-calculator"><b>RICE Calculator</b><span>Prioritize features with RICE and ICE</span></a></li>
+      <li><a href="/doc-check"><b>Doc Check</b><span>Screen documents for fake-document cues</span></a></li>
+    </ul>
+  </main>
+
+  <footer>Datapad · <a href="mailto:hello.datapad@gmail.com">Something broken? Tell us</a></footer>
+
+  <script>
+  (function () {
+    var tools = [
+      { slug: 'ab-test-calculator', name: 'A/B Test Calculator', alias: ['ab', 'abtest', 'ab-test', 'ab-calculator', 'ab-testing', 'significance'] },
+      { slug: 'pre-post-analyzer', name: 'Pre/Post Analyzer', alias: ['prepost', 'pre-post', 'pre-post-analysis', 'impact', 'before-after'] },
+      { slug: 'glimpse', name: 'Glimpse', alias: ['dashboard', 'csv-dashboard', 'csv'] },
+      { slug: 'json-studio', name: 'JSON Studio', alias: ['json', 'jsonstudio', 'json-formatter', 'json-viewer'] },
+      { slug: 'rice-calculator', name: 'RICE Calculator', alias: ['rice', 'ice', 'prioritization', 'prioritisation'] },
+      { slug: 'doc-check', name: 'Doc Check', alias: ['docs', 'doc', 'docheck', 'fake-doc', 'fakedoc', 'document-check', 'fake-document'] }
+    ];
+    function lev(a, b) {
+      var m = a.length, n = b.length, d = [], i, j;
+      for (i = 0; i <= m; i++) { d[i] = [i]; }
+      for (j = 1; j <= n; j++) { d[0][j] = j; }
+      for (i = 1; i <= m; i++) for (j = 1; j <= n; j++)
+        d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      return d[m][n];
+    }
+    var raw = location.pathname.replace(/\/+$/, '');
+    var seg = decodeURIComponent(raw.split('/').filter(Boolean)[0] || '').toLowerCase().replace(/\.html?$/, '').replace(/[_\s]+/g, '-');
+    if (raw) { var p = document.getElementById('path'); p.textContent = location.pathname; p.hidden = false; }
+    if (seg) {
+      var best = null, score = 99;
+      tools.forEach(function (t) {
+        var names = [t.slug].concat(t.alias);
+        names.forEach(function (n) {
+          var s = n === seg ? 0 : (n.indexOf(seg) === 0 || seg.indexOf(n) === 0) && seg.length >= 3 ? 1 : lev(seg, n);
+          if (s < score) { score = s; best = t; }
+        });
+      });
+      if (best && score <= Math.max(2, Math.round(seg.length / 4))) {
+        var box = document.getElementById('suggest');
+        var a = document.createElement('a'); a.href = '/' + best.slug; a.textContent = best.name;
+        box.appendChild(document.createTextNode('Did you mean '));
+        box.appendChild(a);
+        box.appendChild(document.createTextNode('?'));
+        box.hidden = false;
+      }
+    }
+    document.getElementById('back').addEventListener('click', function () {
+      if (history.length > 1) history.back(); else location.href = '/';
+    });
+    if (window.gtag) gtag('event', 'page_not_found', { page_path: location.pathname, page_referrer: document.referrer });
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# Datapad
+
+> Datapad is a set of free, privacy-first tools for developers, analysts and product managers. Every tool runs entirely in the browser: no sign-up, no uploads, no tracking of your data.
+
+## Tools
+
+- [A/B Test Calculator](https://datapad.in/ab-test-calculator): statistical significance for randomized experiments - Z-test, Wilson confidence intervals, power and MDE, Monte Carlo, SRM detection.
+- [Pre/Post Impact Analyzer](https://datapad.in/pre-post-analyzer): before/after analysis for changes you cannot randomize - Welch-corrected Z-test, Cohen's h, revenue impact.
+- [Glimpse](https://datapad.in/glimpse): drop a CSV and get a dashboard with auto-suggested charts, KPI tiles, pivots, calculated fields and shareable links.
+- [JSON Studio](https://datapad.in/json-studio): format, validate, auto-fix, view as a nested table, diff and analyze JSON.
+- [RICE Calculator](https://datapad.in/rice-calculator): RICE and ICE feature prioritization with sensitivity analysis and shareable URLs.
+- [Doc Check](https://datapad.in/doc-check): screen PDFs and images for fake-document cues - file metadata, duplicate files, PDF edit traces and hidden text, JPEG error-level analysis, date and amount logic, GSTIN/PAN/IFSC/Aadhaar/IBAN validation and an editable required-elements rule sheet. Files never leave the browser. Results are review cues, not proof of fraud.
+
+## Optional
+
+- [Sitemap](https://datapad.in/sitemap.xml)
+- Contact: hello.datapad@gmail.com
