@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test doc-check/checks.test.mjs",
+    "test": "node --test doc-check/checks.test.mjs sql-formatter/sql.test.mjs",
     "build": "npm test && node build.mjs",
     "build:local": "FORCE_OBFUSCATE=1 node build.mjs"
   },

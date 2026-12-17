@@ -10,6 +10,7 @@
 - [JSON Studio](https://datapad.in/json-studio): format, validate, auto-fix, view as a nested table, diff and analyze JSON.
 - [RICE Calculator](https://datapad.in/rice-calculator): RICE and ICE feature prioritization with sensitivity analysis and shareable URLs.
 - [Doc Check](https://datapad.in/doc-check): screen PDFs and images for fake-document cues - file metadata, duplicate files, PDF edit traces and hidden text, JPEG error-level analysis, date and amount logic, GSTIN/PAN/IFSC/Aadhaar/IBAN validation and an editable required-elements rule sheet. Files never leave the browser. Results are review cues, not proof of fraud.
+- [SQL Formatter & Explainer](https://datapad.in/sql-formatter): format SQL (BigQuery, PostgreSQL, MySQL, Snowflake, SQL Server, SQLite, standard), minify it, get a step-by-step plain-English explanation of what a query does, a lineage map of tables/CTEs/subqueries, and a linter for common mistakes (NULL comparisons, NOT IN with subqueries, joins without conditions, LEFT JOINs undone by WHERE filters, missing GROUP BY columns, UPDATE/DELETE without WHERE). Optional schema-aware checks from pasted CREATE TABLE statements (unknown tables/columns, ambiguous columns, join type mismatches, SELECT * expansion). Findings are underlined in the editor; the workspace can be maximised. Rule-based and local: the SQL is never uploaded.
 
 ## Optional
 
